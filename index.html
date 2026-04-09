@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Graduation!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1 id="title-text">Medical Student Rares</h1>
+        <p>6 Years of Hard Work. Endless Nights. Countless Coffees.</p>
+        <button id="graduate-btn">Click to Graduate!</button>
+    </header>
+
+    <section class="countdowns container">
+        <div class="clock-box">
+            <h3>Graduation Day</h3>
+            <p id="grad-countdown">Loading...</p>
+        </div>
+        <div class="clock-box">
+            <h3>Residency Exam</h3>
+            <p id="exam-countdown">Loading...</p>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="study-center container">
+        <h2>Residency Command Center</h2>
+        
+        <div class="resources">
+            <a href="https://ankiweb.net/" target="_blank" class="resource-btn">Anki</a>
+            <a href="https://www.uworld.com/" target="_blank" class="resource-btn">UWorld</a>
+            <a href="https://www.amboss.com/" target="_blank" class="resource-btn">Amboss</a>
+        </div>
+
+        <div class="pomodoro">
+            <h3>Study Timer</h3>
+            <div id="timer-display">25:00</div>
+            <div class="timer-controls">
+                <button id="start-timer">Start</button>
+                <button id="pause-timer">Pause</button>
+                <button id="break-timer">5 Min Break</button>
+            </div>
+        </div>
+
+        <div class="motivation-box">
+            <button id="motivation-btn">🚨 Emergency Motivation 🚨</button>
+            <p id="motivation-text">Click when you are burning out!</p>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="journey container">
+        <h2>The 6-Year Journey</h2>
+        <ul class="timeline">
+            <li><strong>Year 1:</strong> Survived Anatomy and the realization of what you signed up for.</li>
+            <li><strong>Year 2:</strong> Pathology, Pharmacology, and living in the library.</li>
+            <li><strong>Year 3:</strong> First clinical rotations! (And the first time wearing the white coat for real).</li>
+            <li><strong>Year 4:</strong> Actually understanding what doctors are saying on rounds.</li>
+            <li><strong>Year 5:</strong> Night shifts, endless exams, and pure survival mode.</li>
+            <li><strong>Year 6:</strong> You made it. The final stretch.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <section class="kudos container">
+        <h2>Wall of Love</h2>
+        <div class="kudos-grid">
+            <div class="kudos-card">"So incredibly proud of you! You are going to be an amazing doctor." - Andy</div>
+            <div class="kudos-card">"Congratulations on surviving the hardest 6 years! Time to celebrate." - Friends</div>
+            <div class="kudos-card">"We always knew you could do it. So proud!" - Mom & Dad</div>
+        </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
